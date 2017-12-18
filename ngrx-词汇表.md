@@ -8,3 +8,4 @@
 | State | 状态 | 保留原文 |
 | selector | 选择器 | 翻译 |
 | reducer | | 保留原文 |
+| meta-reducer | |
