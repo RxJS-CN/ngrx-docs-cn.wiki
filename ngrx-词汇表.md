@@ -9,3 +9,8 @@
 | selector | 选择器 | 翻译 |
 | reducer | | 保留原文 |
 | meta-reducer | 元reducer | 翻译 |
+
+待定部分：
+
++ `meta-reducer` 是翻译为 `元reducer` 还是保留原文
++ `feature module` 是翻译为 `功能模块` 还是 `特性模块`
