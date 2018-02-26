@@ -7,6 +7,7 @@
 | State | 状态 | 保留原文 |
 | selector | 选择器 | 翻译 |
 | reducer | | 保留原文 |
+| reduce | | 归并
 | meta-reducer | | 保留原文
 | feature module| 功能模块 | 翻译，后面英文标注
 | feature state | 功能模块状态 | 翻译，后面英文标注
